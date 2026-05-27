@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+mlflow.db
+mlruns/
+models/
+.pytest_cache/
+song_to_idx.json
+data/pivot_matrix.csv
